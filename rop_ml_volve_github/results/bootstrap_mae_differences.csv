@@ -1,0 +1,7 @@
+Compared model,MAE compared,MAE final,Difference (m/h),95% CI low,95% CI high,Final better (CI > 0),Wells where final is better
+USROP reference GBR,11.192,11.069,0.124,-0.162,0.411,False,2
+Bourgoyne & Young (simplified),11.9,11.069,0.832,0.366,1.299,True,5
+Random Forest,11.641,11.069,0.572,0.199,0.94,True,5
+HGB plain,12.913,11.069,1.844,1.443,2.253,True,6
+Hybrid B&Y + HGB (residual),11.369,11.069,0.301,-0.077,0.689,False,4
+Hybrid (nested-selected),12.648,11.069,1.579,1.132,2.004,True,6
