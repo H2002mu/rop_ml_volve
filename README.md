@@ -70,6 +70,15 @@ On Windows, set the environment variable instead of the `LEAKFREE=1` prefix: `se
 | `07_stats_figures.py` | Moving-block bootstrap CIs of MAE differences; predictions along depth |
 
 The CSV and JSON files (`leakfree_*`, `original_protocol_*`, `bootstrap_mae_differences.csv`, `permutation_importance_mean.csv`, `nested_selection.json`) hold the result tables reported in the paper.
+## XGBoost and SHAP notebooks
+
+| Notebook | Where to run |
+| --- | --- |
+| `rop_xgboost_shap_colab.ipynb` | Google Colab (Runtime > Run all); installs packages and downloads the data itself |
+| `rop_xgboost_shap_local.ipynb` | Anaconda / Jupyter; needs the USROP CSV files in `data/USROP` |
+
+Both repeat the leak-free All-for-One comparison with XGBoost (unconstrained vs physics-guided)
+and compute SHAP values on held-out wells only.
 
 ## Reference
 
