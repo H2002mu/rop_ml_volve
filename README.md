@@ -70,6 +70,7 @@ On Windows, set the environment variable instead of the `LEAKFREE=1` prefix: `se
 | `07_stats_figures.py` | Moving-block bootstrap CIs of MAE differences; predictions along depth |
 
 The CSV and JSON files (`leakfree_*`, `original_protocol_*`, `bootstrap_mae_differences.csv`, `permutation_importance_mean.csv`, `nested_selection.json`) hold the result tables reported in the paper.
+
 ## Reference
 
 Tunkiel, A. T., Sui, D., & Wiktorski, T. (2020). Reference dataset for rate of penetration benchmarking.
