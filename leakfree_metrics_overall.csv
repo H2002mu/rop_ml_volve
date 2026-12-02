@@ -1,0 +1,16 @@
+Model,MAE (m/h),WMAPE (%),RMSE (m/h),R2
+USROP reference GBR (reproduced),11.192,44.808,13.95,0.145
+"Bourgoyne & Young, simplified (physics)",11.9,47.642,15.475,-0.052
+Random Forest,11.641,46.603,15.04,0.006
+H1 hybrid residual (additive),11.369,45.517,14.891,0.026
+H2 = H1 + monotonic WOB/RPM,11.372,45.529,14.836,0.033
+H3 log-ratio residual + monotonic,11.998,48.032,16.334,-0.172
+H4 = H3 without MD/TVD,12.425,49.744,17.446,-0.337
+H5 = H3 + strong regularisation,11.984,47.977,16.202,-0.153
+H6 = H4 + strong regularisation,11.783,47.173,16.456,-0.19
+M1 HGB plain,12.913,51.695,16.617,-0.213
+M2 HGB + monotonic,12.107,48.469,15.486,-0.054
+M3 = M2 without MD/TVD,11.284,45.176,14.803,0.037
+M4 = M3 + strong regularisation,11.473,45.931,14.772,0.041
+"Hybrid, nested-selected (final)",12.648,50.635,17.226,-0.304
+"HGB only, nested-selected (final)",11.069,44.313,13.997,0.139

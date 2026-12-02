@@ -1,0 +1,9 @@
+Model,MAE (m/h),WMAPE (%),RMSE (m/h),R2
+USROP reference GBR (reproduced),10.74,42.998,13.512,0.198
+Bingham (physics),14.845,59.432,18.483,-0.501
+"Bourgoyne & Young, simplified (physics)",11.635,46.581,14.945,0.019
+Random Forest,10.258,41.067,13.676,0.178
+Hist. Gradient Boosting,11.509,46.075,15.111,-0.003
+ANN (MLP),15.128,60.563,20.032,-0.763
+Hybrid B&Y + HGB (residual),10.273,41.127,13.715,0.174
+Hybrid B&Y + HGB (coupled),11.384,45.573,14.744,0.045

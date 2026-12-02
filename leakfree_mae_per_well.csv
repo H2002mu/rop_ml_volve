@@ -1,0 +1,16 @@
+,Well 0,Well 1,Well 2,Well 3,Well 4,Well 5,Well 6
+USROP reference GBR (reproduced),10.95,20.76,11.05,11.14,8.81,12.13,18.46
+"Bourgoyne & Young, simplified (physics)",8.77,28.54,11.42,10.34,9.38,16.42,23.28
+Random Forest,15.58,26.48,13.05,9.61,7.32,12.95,23.21
+H1 hybrid residual (additive),10.27,23.26,12.77,10.7,6.79,14.94,21.37
+H2 = H1 + monotonic WOB/RPM,9.24,25.35,12.6,9.16,8.21,15.74,21.75
+H3 log-ratio residual + monotonic,12.81,34.12,12.01,8.5,8.63,16.58,27.48
+H4 = H3 without MD/TVD,15.35,41.82,11.34,8.12,9.13,14.98,34.74
+H5 = H3 + strong regularisation,14.06,34.2,12.44,9.96,7.12,14.28,27.85
+H6 = H4 + strong regularisation,14.74,38.36,11.39,7.56,8.5,14.18,31.86
+M1 HGB plain,17.3,29.52,13.25,9.88,9.01,17.38,25.29
+M2 HGB + monotonic,17.4,23.44,12.42,9.98,8.54,15.31,21.97
+M3 = M2 without MD/TVD,9.7,31.8,10.61,8.89,9.04,13.62,26.88
+M4 = M3 + strong regularisation,8.4,30.93,11.6,8.79,9.38,14.01,26.17
+"Hybrid, nested-selected (final)",14.74,38.36,12.6,9.16,8.21,16.58,31.86
+"HGB only, nested-selected (final)",9.7,23.44,11.6,8.79,9.04,14.01,21.97
