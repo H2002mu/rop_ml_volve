@@ -41,17 +41,17 @@ pip install -r requirements.txt
 From the repository root (runtime on a 2-core machine: about 1 hour in total; `04` is the longest, ~30 min):
 
 ```bash
-python src/01_eda.py data/USROP outputs/eda                         # data audit and EDA figures
-python src/02_models_afo.py data/USROP outputs/afo_original bingham by rf hgb mlp hyb_res hyb_cpl ref_gbr
-LEAKFREE=1 python src/02_models_afo.py data/USROP outputs/afo_leakfree bingham by rf hgb mlp hyb_res hyb_cpl ref_gbr
-python src/03_evaluate.py outputs/afo_original                      # metrics, original protocol
-python src/03_evaluate.py outputs/afo_leakfree                      # metrics, leak-free protocol
-python src/04_hybrid_tuning.py data/USROP outputs/tuning            # nested selection of H1-H6 and M1-M4
+python 01_eda.py data/USROP outputs/eda                         # data audit and EDA figures
+python 02_models_afo.py data/USROP outputs/afo_original bingham by rf hgb mlp hyb_res hyb_cpl ref_gbr
+LEAKFREE=1 python 02_models_afo.py data/USROP outputs/afo_leakfree bingham by rf hgb mlp hyb_res hyb_cpl ref_gbr
+python 03_evaluate.py outputs/afo_original                      # metrics, original protocol
+python 03_evaluate.py outputs/afo_leakfree                      # metrics, leak-free protocol
+python 04_hybrid_tuning.py data/USROP outputs/tuning            # nested selection of H1-H6 and M1-M4
 cp outputs/afo_leakfree/pred_ref_gbr.npy outputs/afo_leakfree/pred_by.npy outputs/afo_leakfree/pred_rf.npy outputs/tuning/
-python src/03_evaluate.py outputs/tuning                            # final comparison table
-python src/05_by_per_section_check.py data/USROP                    # B&Y per hole section (sensitivity)
-python src/06_interpret.py data/USROP outputs/interpretation        # permutation importance, partial dependence
-python src/07_stats_figures.py data/USROP outputs/tuning outputs/final   # block bootstrap, depth plots
+python 03_evaluate.py outputs/tuning                            # final comparison table
+python 05_by_per_section_check.py data/USROP                    # B&Y per hole section (sensitivity)
+python 06_interpret.py data/USROP outputs/interpretation        # permutation importance, partial dependence
+python 07_stats_figures.py data/USROP outputs/tuning outputs/final   # block bootstrap, depth plots
 ```
 
 On Windows, set the environment variable instead of the `LEAKFREE=1` prefix: `set LEAKFREE=1` (cmd) or
@@ -69,8 +69,7 @@ On Windows, set the environment variable instead of the `LEAKFREE=1` prefix: `se
 | `06_interpret.py` | Permutation importance on held-out wells; partial dependence (M1 vs M4) |
 | `07_stats_figures.py` | Moving-block bootstrap CIs of MAE differences; predictions along depth |
 
-The `results/` folder holds the metric tables reported in the paper.
-
+The CSV and JSON files (`leakfree_*`, `original_protocol_*`, `bootstrap_mae_differences.csv`, `permutation_importance_mean.csv`, `nested_selection.json`) hold the result tables reported in the paper.
 ## Reference
 
 Tunkiel, A. T., Sui, D., & Wiktorski, T. (2020). Reference dataset for rate of penetration benchmarking.
